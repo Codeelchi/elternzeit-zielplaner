@@ -8,6 +8,7 @@ Aktueller Status (Release weiterhin NO-GO): [Technischer Projektstatus](docs/STA
 - Zielsuche im einfachen Modus: fehlende Angaben (Standardfall, zu versteuerndes Einkommen, Haushaltsausgaben) lassen sich direkt am Formular ergänzen.
 - Eingabefehler stehen unter dem betroffenen Feld, Mindestschrift 12 px, wärmere Farben, verständlichere Beschriftungen.
 - Keine Änderung an Rechenlogik, Rechtskatalog, JSON-Schema 1 oder Release-Sperre.
+- Ergänzt: Grafik „Geld je Lebensmonat“, umbrechende Reiter in den Fachansichten, Kölner Anlaufstellen (Stand 24.12.2026), Nachtrag zur Mutterschutz-Recherche, auf dem Handy keine fixierte Fußleiste mehr im Schnellstart.
 
 ## Aus der README verschobene Statusblöcke (Stand 29.10.2026, unverändert übernommen)
 

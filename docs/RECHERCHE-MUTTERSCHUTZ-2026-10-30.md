@@ -29,3 +29,10 @@ Am 30.10.2026 waren `www.gesetze-im-internet.de` und `familienportal.de` aus der
 - Erst danach: Geldlogik und Tests anpassen; Gate-Änderung ausschließlich durch die verantwortlichen Personen.
 
 Dieses Dokument ist **keine Rechts- oder Leistungsauskunft** und hebt keinen Blocker auf.
+
+## Nachtrag 24.12.2026: Primärquellen abgerufen (keine Fachfreigabe, kein Gate geändert)
+
+- Fristrechnung: § 3 MuSchG (acht Wochen) mit §§ 187 Abs. 1, 188 Abs. 2 BGB ergibt für die Geburt am 20.05.2026 ein Schutzfristende am **15.07.2026**, also 26 Tage im 2. Lebensmonat (20.06.–19.07.) und **4** verbleibende Tage. Das entspricht dem Modell. Dies ist eine eigene Herleitung.
+- Bundesfamilienportal, Elterngeld-FAQ, „Tageweise Verrechnung“: nennt für dasselbe Beispiel das Ende am **14. Juli** und **5** verbleibende Tage (https://familienportal.de/familienportal/familienleistungen/elterngeld/faq).
+- § 19 Abs. 1 MuSchG und § 24i Abs. 3 SGB V: Mutterschaftsgeld auch für den Entbindungstag. § 3 Abs. 1 BEEG: anteilige Anrechnung. Keine der gelesenen Quellen erklärt den Unterschied von einem Tag.
+- Ergebnis: Widerspruch zwischen Portalbeispiel und Fristrechnung. Klärung nur durch die Elterngeldstelle bzw. anhand des Bescheids der Krankenkasse; bis dahin bleibt der Blocker bestehen.

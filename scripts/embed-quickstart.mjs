@@ -19,7 +19,10 @@ const inputs=[
  {start:'/* V44_RUNTIME_START */',end:'/* V44_RUNTIME_END */',src:'src/v44-panel.js'},
  {start:'/* V45_STYLES_START */',end:'/* V45_STYLES_END */',src:'src/v45-panel.css'},
  {start:'<!-- V45_MARKUP_START -->',end:'<!-- V45_MARKUP_END -->',src:'src/v45-panel.html'},
- {start:'/* V45_RUNTIME_START */',end:'/* V45_RUNTIME_END */',src:'src/v45-panel.js'}
+ {start:'/* V45_RUNTIME_START */',end:'/* V45_RUNTIME_END */',src:'src/v45-panel.js'},
+ {start:'/* V46_STYLES_START */',end:'/* V46_STYLES_END */',src:'src/v46-koeln.css'},
+ {start:'<!-- V46_MARKUP_START -->',end:'<!-- V46_MARKUP_END -->',src:'src/v46-koeln.html'},
+ {start:'/* V46_RUNTIME_START */',end:'/* V46_RUNTIME_END */',src:'src/v46-koeln.js'}
 ];
 let html=readFileSync(htmlPath,'utf8');
 for(const item of inputs){

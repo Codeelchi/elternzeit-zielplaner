@@ -40,6 +40,8 @@ const QuickStartV38=(()=>{
    btn.textContent=order<0?'':String(order+1).padStart(2,'0')+' '+(extra?'Detail: ':'')+String(slides[i]?.dataset.title||'Ansicht');
    if(i===slideIndex)btn.setAttribute('aria-current','step');else btn.removeAttribute('aria-current');
   }
+  const nav=node('sectionNav'),active=nav?.querySelector('[aria-current="step"]');
+  if(active&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,active.offsetLeft-nav.offsetLeft-(nav.clientWidth-active.offsetWidth)/2);
   const position=indices.indexOf(slideIndex);
   if(position>=0&&indices.length){
    node('counter').textContent=(position+1)+' / '+indices.length;
@@ -294,6 +296,19 @@ const QuickStartV38=(()=>{
    '<ul>'+entries.map(([name,value])=>'<li><span>'+escValue(name)+'</span><strong>'+escValue(value)+'</strong></li>').join('')+'</ul>'+
    '<p class="v38-caption">„Bekannt“ oder „übernommen“ bedeutet keine amtliche Prüfung. Der Rechner überträgt keine Werte an eine Behörde.</p></section>';
  }
+ // Säulen je Lebensmonat: Rest nach Kosten, sonst Einnahmen. Nur Darstellung vorhandener Werte.
+ function monthChartMarkup(rows,known){
+  const values=rows.map(x=>Number(known?x.cashAfter:x.income)||0);
+  if(values.length<2)return '';
+  const top=Math.max(1,...values.map(Math.abs));
+  const what=known?'Rest nach Haushalts- und Kita-Kosten':'Einnahmen vor Haushalts- und Kita-Kosten';
+  const low=values.indexOf(Math.min(...values)),high=values.indexOf(Math.max(...values));
+  return '<section class="v46-chart" aria-label="Geld je Lebensmonat"><h4>Geld je Lebensmonat</h4>'+
+   '<p class="v38-caption">'+what+' (Modellwerte). Am wenigsten in LM '+(low+1)+': '+eur(values[low])+'. Am meisten in LM '+(high+1)+': '+eur(values[high])+'.</p>'+
+   '<ol class="v46-bars" tabindex="0" aria-label="'+what+' je Lebensmonat">'+values.map((v,i)=>
+    '<li'+(v<0?' class="negative"':'')+' title="LM '+(i+1)+': '+eur(v)+'"><span class="v46-track" aria-hidden="true"><span style="height:'+Math.round(Math.abs(v)/top*100)+'%"></span></span><span aria-hidden="true">'+(i+1)+'</span><span class="v46-sr">LM '+(i+1)+': '+eur(v)+'</span></li>').join('')+'</ol>'+
+   (values.some(v=>v<0)?'<p class="v38-caption">Dunkelrot: In diesen Monaten reichen die Modelleinnahmen nicht für die Kosten.</p>':'')+'</section>';
+ }
  function summary(){
   if(mode==='idle')return '<h3>Beispiel auswählen</h3><p>'+(PUBLIC_TEST_PREVIEW?'Startet ohne Eingaben. Verändert Einkommen und Betreuungsdauer nur mit frei erfundenen Zahlen.':'Startet ohne Eingaben. Danach könnt ihr Einkommen und Betreuungsdauer persönlich anpassen.')+'</p>';
   if(!Array.isArray(current?.rows)||current.rows.length===0)return '<div class="v38-notice">Der Monatsplan konnte nicht berechnet werden.</div>';
@@ -351,6 +366,7 @@ const QuickStartV38=(()=>{
     '<p class="v41-totals"><strong>Modellierte Einnahmen vor Haushalts- und Kita-Kosten über '+until+' LM: '+eur(grossTotal)+'</strong>'+
     (known?'<span>Rest nach Haushalts- und Kita-Kosten über '+until+' LM: '+eur(cashTotal)+'. Weitere Kosten und Steuern können fehlen.</span>':
      '<span>Persönliche Haushaltsausgaben sind unbekannt; daher keine Aussage über verfügbares Restbudget, Engpässe oder Rücklagen.</span>')+'</p>'+
+    monthChartMarkup(rows,known)+
     dataQualityMarkup()+
     nextStepsMarkup()+bridgeMarkup()+
     '<details class="v41-review"><summary>Alle Einschränkungen und Hinweise ('+notices.length+')</summary>'+

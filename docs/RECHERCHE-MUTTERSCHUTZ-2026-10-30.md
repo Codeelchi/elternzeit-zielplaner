@@ -36,3 +36,11 @@ Dieses Dokument ist **keine Rechts- oder Leistungsauskunft** und hebt keinen Blo
 - Bundesfamilienportal, Elterngeld-FAQ, „Tageweise Verrechnung“: nennt für dasselbe Beispiel das Ende am **14. Juli** und **5** verbleibende Tage (https://familienportal.de/familienportal/familienleistungen/elterngeld/faq).
 - § 19 Abs. 1 MuSchG und § 24i Abs. 3 SGB V: Mutterschaftsgeld auch für den Entbindungstag. § 3 Abs. 1 BEEG: anteilige Anrechnung. Keine der gelesenen Quellen erklärt den Unterschied von einem Tag.
 - Ergebnis: Widerspruch zwischen Portalbeispiel und Fristrechnung. Klärung nur durch die Elterngeldstelle bzw. anhand des Bescheids der Krankenkasse; bis dahin bleibt der Blocker bestehen.
+
+## Nachtrag 2 vom 24.12.2026: veröffentlichte Beispiele und Urteile (keine Fachfreigabe)
+
+- ZBFS Bayern (Elterngeldstelle), FAQ „Berechnung (Höhe)“: Geburt 10.07.2024, Mutterschaftsgeld und Arbeitgeberzuschuss bis **04.09.2024** (Geburt + 56 Tage), 5 Resttage im 2. Lebensmonat (31 Tage). https://www.zbfs.bayern.de/familienleistungen/elterngeld/faq/berechnung_hoehe/
+- Dieselbe Zählweise auf den 20.05.2026 übertragen (eigene Rechnung): Ende **15.07.**, **4** Resttage. Das entspricht Modell und Fristrechnung; das Familienportal-Beispiel (14.07., Geburt + 55) weicht ab.
+- BSG B 10 EG 11/10 R (2011) und B 10 EG 4/20 R (2022) bestätigen bzw. behandeln die taggenaue Anrechnung, enthalten aber keinen Acht-Wochen-Standardfall, der die Frage entscheidet.
+- NRW-Hinweisblatt BEEG (Stand Mai 2025): kein datiertes Beispiel zum Ende nach der Geburt gefunden.
+- Bewertung: Die Belege sprechen überwiegend für 4 Tage. Verbindlich ist das nicht; der Blocker und die Gates bleiben unverändert, bis eine zuständige Stelle bestätigt.

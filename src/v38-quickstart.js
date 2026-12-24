@@ -366,8 +366,26 @@ const QuickStartV38=(()=>{
     '<button class="navbtn alt" type="button" data-v38-goto="slide-10">Regelprüfung ansehen</button></div>';
  }
 
+ function renderGoalNeeds(){
+  const box=node('v38GoalNeeds');if(!box)return;
+  const standard=node('v38NeedStandard'),zve=node('v38NeedZve'),expenses=node('v38NeedExpenses');
+  const missing=s.standardCaseConfirmed!==true||s.zve===''||s.zve===undefined||s.zve===null||!costsKnown();
+  // Solange jemand in der Box tippt, bleibt sie stehen.
+  box.hidden=mode==='idle'||(!missing&&!box.contains(document.activeElement));
+  if(document.activeElement!==standard)standard.value=s.standardCaseConfirmed===true?'yes':s.standardCaseConfirmed===false?'no':'';
+  if(document.activeElement!==zve)zve.value=String(s.zve??'');
+  if(document.activeElement!==expenses)expenses.value=String(s.expenses??'');
+ }
+ // Spiegelt die Eingaben in die vorhandenen Fachfelder; Prüfung und Speichern bleiben dort.
+ function forwardNeed(fromId,toId,type){
+  node(fromId)?.addEventListener(type,()=>{
+   const target=node(toId);if(!target)return;
+   target.value=node(fromId).value;target.dispatchEvent(new Event(type,{bubbles:true}));
+  });
+ }
  function refresh(){
   if(!node('v38QuickStart'))return;
+  renderGoalNeeds();
   navRefresh();costRefresh();
   if(!goalFormDirty)syncGoalForm();
   const output=node('v38Summary');
@@ -423,7 +441,9 @@ const QuickStartV38=(()=>{
    markResultOutdated('Bitte das markierte Schnellstartfeld korrigieren. Die Kennzahlen zeigen weiterhin den letzten gültigen Entwurf.');
    input.setAttribute('aria-invalid','true');
    input.setAttribute('aria-describedby','v38PersonalError');
+   if(error)(input.closest('label')||input).insertAdjacentElement('afterend',error);
    input.focus();
+   error?.scrollIntoView?.({block:'nearest'});
   }
  }
  function clearFieldErrors(){
@@ -627,6 +647,9 @@ const QuickStartV38=(()=>{
    node(id)?.addEventListener('click',event=>simpleStep(delta,event),true);
   for(const id of ['v38Advanced','v41ModeToggle'])
    node(id)?.addEventListener('click',()=>{expert=!expert;refresh();if(id==='v41ModeToggle')closeMobile();});
+  forwardNeed('v38NeedStandard','standardCaseConfirmed','change');
+  forwardNeed('v38NeedZve','zve','input');
+  forwardNeed('v38NeedExpenses','expenses','input');
   node('v38PersonalForm')?.addEventListener('submit',personalSubmit);
   node('v311GoalsForm')?.querySelectorAll('input,select').forEach(input=>
    input.addEventListener('input',()=>{goalFormDirty=true;clearGoalInputError();}));

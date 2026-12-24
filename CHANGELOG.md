@@ -2,6 +2,13 @@
 
 Aktueller Status (Release weiterhin NO-GO): [Technischer Projektstatus](docs/STATUS-TECHNISCH-2026-10-19.md).
 
+## Unveröffentlicht – Papierkram & Termine, Nutzbarkeit (24.12.2026)
+
+- Neuer Bereich „Papierkram & Termine“: Entwurf zur Anmeldung der Elternzeit, Kalenderdatei mit Erinnerung vor der Anmeldefrist, Unterlagen-Checkliste und Hinweise zum Arbeitgebergespräch. Fristen stammen aus der bestehenden Antragscheckliste; Namen und Anschrift werden weder gespeichert noch exportiert. Die Kurzfassungen zu BEEG §§ 15–18 sind fachlich noch nicht geprüft.
+- Zielsuche im einfachen Modus: fehlende Angaben (Standardfall, zu versteuerndes Einkommen, Haushaltsausgaben) lassen sich direkt am Formular ergänzen.
+- Eingabefehler stehen unter dem betroffenen Feld, Mindestschrift 12 px, wärmere Farben, verständlichere Beschriftungen.
+- Keine Änderung an Rechenlogik, Rechtskatalog, JSON-Schema 1 oder Release-Sperre.
+
 ## Aus der README verschobene Statusblöcke (Stand 29.10.2026, unverändert übernommen)
 
 **Rechnergestaltung und Wunschkalender:** Der Wunschkalender ist direkt vom Rechner-Einstieg erreichbar und seine Monate sind nach Lebensjahren gruppiert. Rechner und Familienstart verwenden eine gemeinsame warme Gestaltung. Der Direktdatei-Nachweis und fünf separate Kalender-Browserfälle wurden erfolgreich ausgeführt; Produktrelease bleibt **NO-GO**.

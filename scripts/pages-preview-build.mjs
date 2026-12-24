@@ -61,7 +61,7 @@ function enrichPlanner(html,packageVersion,ruleDate){
   'planer version wording');
  for(const [section,id] of [
   ['Grundlagen','slide-2'],['Zeitachsen','slide-axes'],['Cashflow','slide-5'],['Monatsdetail','slide-6'],
-  ['Naechste Schritte','slide-9'],['Plan prüfen','slide-10']
+  ['Nächste Schritte','slide-9'],['Plan prüfen','slide-10']
  ]){
   const tag='<section class="slide" data-title="'+section+'" id="'+id+'">';
   html=replaceOnce(html,tag,tag+'\n'+contextNotice(id),'section '+id);

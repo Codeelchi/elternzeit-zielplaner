@@ -40,6 +40,7 @@
   <button type="button" id="v42OpenFromStart" class="navbtn">Monatsplaner öffnen</button>
   <button type="button" id="v311GoalJump" class="navbtn alt">Ziele statt Vorlage festlegen</button>
   <button type="button" id="v315CareJump" class="navbtn alt">Kita-Eingewöhnung planen</button>
+  <button type="button" id="v45Jump" class="navbtn alt">Papierkram &amp; Termine</button>
   <button type="button" id="v38Advanced" class="navbtn alt" aria-pressed="false">Fachansichten einblenden</button>
  </div>
  <details id="v38Personal" class="v38-personal">
@@ -86,7 +87,7 @@
   </form>
  </details>
  <aside class="v38-advice" aria-label="Weitere Orientierung">
-  <div><h3>Gut zu wissen für euren Plan</h3><p>Kurze Orientierung zu Geld, Arbeit und Betreuung. Die Hinweise ändern keine Beträge und ersetzen keine individuelle Beratung.</p></div>
+  <div><h3>Beratung und Orientierung</h3><p>Kurze Orientierung zu Geld, Arbeit und Betreuung. Die Hinweise ändern keine Beträge und ersetzen keine individuelle Beratung.</p></div>
   <a href="start.html#beratung" target="_blank" rel="noopener noreferrer">Familienstart &amp; Beratung ↗ <span>(neuer Tab)</span></a>
  </aside>
  <p id="v38OutdatedResult" class="note warn" role="status" aria-live="polite" hidden></p>
@@ -94,16 +95,26 @@
   <h3>Beispiel auswählen</h3><p>Nach einem Klick erscheinen Betreuung, Monatseinnahmen und die Grenzen der Modellrechnung.</p>
  </div> <section id="v311Goals" class="v311-goals" aria-labelledby="v311GoalsTitle">
   <div class="v311-goals-header">
-   <span class="eyebrow">Neu · Zielplanung</span>
+   <span class="eyebrow">Zielplanung</span>
    <h3 id="v311GoalsTitle">Was soll euer Familienplan erreichen?</h3>
    <p>Wählt zuerst ein Beispiel oder gebt eigene Zahlen ein. Danach legt ihr fest, welche Betreuungs- und Budgetziele euer Plan erfüllen soll. Die bestehende Suche prüft passende Monatsmuster – ohne euren Plan ungefragt zu ersetzen.</p>
+  </div>
+  <div id="v38GoalNeeds" class="v38-goal-needs" hidden>
+   <strong>Bevor die Suche starten kann, bitte ergänzen:</strong>
+   <label for="v38NeedStandard">Passt das auf euch? Zwei angestellte Eltern in Deutschland, gemeinsamer Haushalt, eigene Betreuung, ein regulär geborenes Kind, keine Selbstständigkeit oder andere Sonderfälle.
+    <select id="v38NeedStandard"><option value="">Bitte auswählen</option><option value="yes">Ja, das passt auf uns</option><option value="no">Nein oder unklar</option></select></label>
+   <label for="v38NeedZve">Gemeinsames zu versteuerndes Einkommen im Jahr vor der Geburt (€), steht im Steuerbescheid
+    <input id="v38NeedZve" type="number" min="0" max="1000000000" step="0.01" inputmode="decimal"></label>
+   <p class="v38-caption">Das ist nicht euer Auszahlungsnetto.</p>
+   <label for="v38NeedExpenses">Eure Haushaltsausgaben pro Monat (€), nötig für Geldziele
+    <input id="v38NeedExpenses" type="number" min="0" max="100000" step="0.01" inputmode="decimal"></label>
   </div>
   <form id="v311GoalsForm" novalidate>
    <div class="v38-form-grid">
     <label for="v311Priority">Was ist euch besonders wichtig?
      <select id="v311Priority">
       <option value="balanced">Elternzeit möglichst ausgewogen aufteilen</option>
-      <option value="floor">Rest nach Haushalts- und Kita-Kosten je LM stabil halten</option>
+      <option value="floor">Rest nach Haushalts- und Kita-Kosten jeden Monat stabil halten</option>
       <option value="income">Rest nach Haushalts- und Kita-Kosten über den Zeitraum möglichst hoch halten</option>
       <option value="robust">Auch bei schlechteren Annahmen planen</option>
       <option value="father">Mehr volle Monate für Elternteil 1</option>
@@ -111,15 +122,15 @@
     </label>
     <label for="v311Care">Wie lange soll Betreuung gesichert sein?
      <select id="v311Care">
-      <option value="12">Bis LM 12</option>
-      <option value="14">Bis LM 14</option>
-      <option value="18">Bis LM 18</option>
-      <option value="24">Bis LM 24</option>
-      <option value="30">Bis LM 30</option>
-      <option value="36">Bis LM 36</option>
+      <option value="12">Bis Lebensmonat 12</option>
+      <option value="14">Bis Lebensmonat 14</option>
+      <option value="18">Bis Lebensmonat 18</option>
+      <option value="24">Bis Lebensmonat 24</option>
+      <option value="30">Bis Lebensmonat 30</option>
+      <option value="36">Bis Lebensmonat 36</option>
      </select>
     </label>
-    <label for="v311Minimum">Mindest-Rest nach Haushalts- und Kita-Kosten je LM (€)
+    <label for="v311Minimum">Mindest-Rest nach Haushalts- und Kita-Kosten je Lebensmonat (€)
      <input id="v311Minimum" type="number" min="0" max="100000" step="0.01" inputmode="decimal" placeholder="Optional, keine Untergrenze">
     </label>
     <label for="v311CareMode">Was heißt Betreuung in eurem Modell?

@@ -1,10 +1,10 @@
 {
   "format": "direct-file-offline-technical-proof-v1",
   "status": "AUTOMATED_ONLY_NOT_INDEPENDENT",
-  "generatedAt": "2026-12-24T08:15:59.279Z",
+  "generatedAt": "2026-12-24T08:50:34.532Z",
   "appVersion": "3.10.0",
   "sourceSha256": {
-    "index.html": "06fbb793a748f5ab5371b2396f172170653f49162ee2e7f51605887aa5d5fd14",
+    "index.html": "2c45671f65eca477f3124543d04460ab92c2a78cc55a939f4761f2bf52bec043",
     "start.html": "25e8ed019a46ae684c2c6813a1c9c5047bc9d945c2e095ac49a4b421f04224ee",
     "tests/e2e/current-direct-file.spec.mjs": "1a457d3f57006470074365948f65533b17c7967f9a0401c3f092f5419691ed29",
     "playwright.direct-file.config.mjs": "7b30c154a12ec2758ec0a0b4dbae487df20d9aaa4aec7b4fd737dc30b3b9bdb5",
@@ -25,7 +25,7 @@
       "direct-file safe JSON export/import, storage refusal, 2027 caution and restart without network",
       "direct-file is actual local content for both independent entry points, not the historical QA snapshot"
     ],
-    "durationMs": 69292
+    "durationMs": 54350
   },
   "constraints": {
     "pageProtocol": "file:",

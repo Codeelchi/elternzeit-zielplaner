@@ -353,6 +353,18 @@ body.v38-lite .footer-nav .counter{font-size:.875rem;font-variant-numeric:tabula
 
 @media(max-width:720px){.toast{bottom:92px;width:max-content}}
 
+.v46-chart{margin:14px 0}
+.v46-bars{display:flex;gap:3px;list-style:none;margin:8px 0 0;padding:0 0 4px;overflow-x:auto}
+.v46-bars li{flex:1 0 20px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;position:relative}
+.v46-track{display:flex;align-items:flex-end;width:100%;height:110px;background:#f0ede4;border-radius:4px}
+.v46-track span{display:block;width:100%;background:#1d6b5a;border-radius:4px}
+.v46-bars li.negative .v46-track span{background:#8f2d1f}
+.v46-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:900px){body.v38-expert #sectionNav{flex-wrap:wrap;overflow:visible}}
+/* Handy: unten nichts festklemmen, die Reiter oben reichen. Vor der ersten Auswahl keine zweite Überschrift. */
+@media(max-width:720px){body.v38-lite .footer-nav{position:static;box-shadow:none}}
+body.v38-pristine #v38Summary>h3{display:none}
+
 /* V38_STYLES_END */
 /* V42_STYLES_START */
 /* Paket 2: model-only family time track and ephemeral comparisons. */
@@ -707,6 +719,18 @@ body.v38-lite .footer-nav .counter{font-size:.875rem;font-variant-numeric:tabula
 }
 
 /* V45_STYLES_END */
+/* V46_STYLES_START */
+.v46-cologne{margin:14px 0;border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:#fff}
+.v46-cologne summary{font-weight:700;cursor:pointer}
+.v46-cologne ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.v46-cologne li{border:1px solid var(--line);border-radius:10px;padding:12px;overflow-wrap:anywhere}
+.v46-cologne h4{margin:0 0 6px}
+.v46-cologne dl{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;margin:8px 0}
+.v46-cologne dt{font-weight:700}
+.v46-cologne dd{margin:0}
+.v46-cologne a{color:#175d50}
+
+/* V46_STYLES_END */
 
 /* V3.17: descriptive scope gate, deliberately never a positive release badge. */
 .v317-scope{border:1px solid #b8cec9;background:#f6f9f7;border-radius:12px;padding:14px 17px;margin:12px 0 18px;overflow-wrap:anywhere}
@@ -894,6 +918,7 @@ html{scroll-padding-top:84px;scroll-padding-bottom:84px}
   <button type="button" id="v311GoalJump" class="navbtn alt">Ziele statt Vorlage festlegen</button>
   <button type="button" id="v315CareJump" class="navbtn alt">Kita-Eingewöhnung planen</button>
   <button type="button" id="v45Jump" class="navbtn alt">Papierkram &amp; Termine</button>
+  <button type="button" id="v46Jump" class="navbtn alt">Anlaufstellen in Köln</button>
   <button type="button" id="v38Advanced" class="navbtn alt" aria-pressed="false">Fachansichten einblenden</button>
  </div>
  <details id="v38Personal" class="v38-personal">
@@ -1075,6 +1100,33 @@ html{scroll-padding-top:84px;scroll-padding-bottom:84px}
 </details>
 
 <!-- V45_MARKUP_END -->
+<!-- V46_MARKUP_START -->
+<details class="v46-cologne" id="v46Cologne">
+ <summary>Anlaufstellen für Familien in Köln</summary>
+ <p class="v38-caption">Angaben von den verlinkten Seiten, abgerufen am 24.12.2026. Zeiten und Nummern können sich ändern. Keine Werbung, keine Partnerschaft.</p>
+ <p id="v46Holiday" class="note warn" hidden>Die städtischen Seiten melden Betriebsferien: vom 24.12.2026 bis 03.01.2027 geschlossen.</p>
+ <h3>Rund um die Geburt</h3>
+ <ul>
+   <li><h4>Familienhebammen (Frühe Hilfen)</h4><p>Kostenlose, vertrauliche Unterstützung ab der Schwangerschaft bis zum ersten Geburtstag, bei Bedarf mit Hausbesuch.</p><dl><dt>Telefon</dt><dd><a href="tel:+4922122129299">0221 221-29299</a></dd><dt>E-Mail</dt><dd><a href="mailto:fruehehilfen@stadt-koeln.de">fruehehilfen@stadt-koeln.de</a></dd><dt>Adresse</dt><dd>Neumarkt 15–21, 50667 Köln</dd><dt>Zeiten</dt><dd>Telefonisch Mo, Di, Fr 9–12 Uhr, sonst Anrufbeantworter mit Rückruf</dd></dl><a href="https://www.stadt-koeln.de/service/produkt/fruhe-hilfen-familienhebammen-im-gesundheitsamt" target="_blank" rel="noopener noreferrer">Quelle: Familienhebammen (Frühe Hilfen) (neuer Tab)</a></li>
+   <li><h4>Standesamt: Geburtsurkunde</h4><p>Kölner Kliniken melden die Geburt an. Nach Hausgeburt oder Geburtshaus legt ihr die Geburtsanzeige selbst vor. Die Urkunden für Kindergeld, Krankenkasse und Elterngeld sind gebührenfrei.</p><dl><dt>Telefon</dt><dd><a href="tel:+4922122125885">0221 221-25885</a></dd><dt>E-Mail</dt><dd><a href="mailto:beurkundung-neugeborene@stadt-koeln.de">beurkundung-neugeborene@stadt-koeln.de</a></dd><dt>Adresse</dt><dd>Gülichplatz 1–3, 50667 Köln</dd><dt>Zeiten</dt><dd>Mo, Do 8–16 Uhr; Di 8–18 Uhr; Mi, Fr 8–12 Uhr. Vorsprache nur mit Termin</dd></dl><a href="https://www.stadt-koeln.de/service/produkt/beurkundung-von-geburten" target="_blank" rel="noopener noreferrer">Quelle: Standesamt: Geburtsurkunde (neuer Tab)</a></li>
+ </ul>
+ <h3>Elterngeld und Elternzeit</h3>
+ <ul>
+   <li><h4>Elterngeldstelle Köln</h4><p>Kostenlose Beratung zu Elterngeld und Elternzeit für Menschen mit Wohnsitz in Köln.</p><dl><dt>Telefon</dt><dd><a href="tel:+4922122130700">0221 221-30700</a></dd><dt>E-Mail</dt><dd><a href="mailto:elterngeldstelle@stadt-koeln.de">elterngeldstelle@stadt-koeln.de</a></dd><dt>Adresse</dt><dd>Ottmar-Pohl-Platz 1, 51103 Köln</dd><dt>Zeiten</dt><dd>Mo, Do, Fr 8–12:30 Uhr; Di 8–18 Uhr</dd></dl><a href="https://www.stadt-koeln.de/service/produkt/elternzeit" target="_blank" rel="noopener noreferrer">Quelle: Elterngeldstelle Köln (neuer Tab)</a></li>
+ </ul>
+ <h3>Kinderbetreuung</h3>
+ <ul>
+   <li><h4>Familienbüro</h4><p>Beratung zur Kita-Anmeldung und zum Elternportal LITTLE BIRD, Wegweiser für Familien mit Kindern bis 6 Jahre.</p><dl><dt>Telefon</dt><dd><a href="tel:+4922122121221">0221 221-21221</a></dd><dt>E-Mail</dt><dd><a href="mailto:familienbuero@stadt-koeln.de">familienbuero@stadt-koeln.de</a></dd><dt>Adresse</dt><dd>Kalk Karree, Ottmar-Pohl-Platz 1, 51103 Köln</dd><dt>Zeiten</dt><dd>Ohne Termin Di 8–12, Do 8–12 und 14–16 Uhr; mit Termin Mo, Di, Fr 8–12 Uhr</dd></dl><p>Städtische Kitas vergeben Plätze nach Antragsdatum: so früh wie möglich vormerken. Freie Träger haben eigene Kriterien.</p><a href="https://www.stadt-koeln.de/service/adressen/familienbuero" target="_blank" rel="noopener noreferrer">Quelle: Familienbüro (neuer Tab)</a></li>
+   <li><h4>Kontaktstelle Kindertagespflege</h4><p>Beratung und Vermittlung von Plätzen bei Tagesmüttern und Tagesvätern.</p><dl><dt>Telefon</dt><dd><a href="tel:+492219139270">0221 913927-0</a></dd><dt>E-Mail</dt><dd><a href="mailto:kontakt@kindertagespflege-koeln.de">kontakt@kindertagespflege-koeln.de</a></dd><dt>Adresse</dt><dd>Venloer Straße 53, 50672 Köln</dd><dt>Zeiten</dt><dd>Mo, Di, Do 8:30–15 Uhr; Mi 13–16 Uhr; Fr 8:30–12 Uhr</dd></dl><a href="https://www.kindertagespflege-koeln.de/" target="_blank" rel="noopener noreferrer">Quelle: Kontaktstelle Kindertagespflege (neuer Tab)</a></li>
+ </ul>
+ <h3>Geld und Vergünstigungen</h3>
+ <ul>
+   <li><h4>FamilienPlusPunkt</h4><p>Kostenlose Vorteilskarte für Kölner Familien mit mindestens einem Kind unter 18. Antrag online, schriftlich oder im Familienbüro.</p><dl></dl><a href="https://www.stadt-koeln.de/leben-in-koeln/familie/familienpluspunkt" target="_blank" rel="noopener noreferrer">Quelle: FamilienPlusPunkt (neuer Tab)</a></li>
+   <li><h4>Köln-Pass</h4><p>Vergünstigungen zum Beispiel bei Museen und KVB für Haushalte mit kleinem Einkommen oder bestimmten Leistungen.</p><dl><dt>Telefon</dt><dd><a href="tel:+492212210">0221 221-0</a></dd><dt>E-Mail</dt><dd><a href="mailto:Sozialamt.KoelnPass@stadt-koeln.de">Sozialamt.KoelnPass@stadt-koeln.de</a></dd><dt>Adresse</dt><dd>Wiener Platz 2a, 51065 Köln</dd><dt>Zeiten</dt><dd>Mo, Di, Do, Fr 8–12 Uhr und nach Vereinbarung</dd></dl><a href="https://www.stadt-koeln.de/service/produkt/koeln-pass" target="_blank" rel="noopener noreferrer">Quelle: Köln-Pass (neuer Tab)</a></li>
+ </ul>
+ <p class="v38-caption">Hinweis zur Frist: Die Stadtseite zur Elternzeit nennt noch die eigenhändige Unterschrift. Für Geburten ab dem 1. Mai 2025 genügt nach § 16 BEEG die Textform, etwa eine E-Mail.</p>
+</details>
+<!-- V46_MARKUP_END -->
    <details id="planningKnowledge" class="planning-knowledge">
     <summary>Gut zu wissen für euren Plan <span id="planningKnowledgeCount"></span></summary>
     <p class="footnote">Kurze Orientierung zu Geld, Arbeit und Betreuung. Die Hinweise ändern keine Beträge und ersetzen keine individuelle Beratung.</p>
@@ -6988,6 +7040,8 @@ const QuickStartV38=(()=>{
    btn.textContent=order<0?'':String(order+1).padStart(2,'0')+' '+(extra?'Detail: ':'')+String(slides[i]?.dataset.title||'Ansicht');
    if(i===slideIndex)btn.setAttribute('aria-current','step');else btn.removeAttribute('aria-current');
   }
+  const nav=node('sectionNav'),active=nav?.querySelector('[aria-current="step"]');
+  if(active&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,active.offsetLeft-nav.offsetLeft-(nav.clientWidth-active.offsetWidth)/2);
   const position=indices.indexOf(slideIndex);
   if(position>=0&&indices.length){
    node('counter').textContent=(position+1)+' / '+indices.length;
@@ -7242,6 +7296,19 @@ const QuickStartV38=(()=>{
    '<ul>'+entries.map(([name,value])=>'<li><span>'+escValue(name)+'</span><strong>'+escValue(value)+'</strong></li>').join('')+'</ul>'+
    '<p class="v38-caption">„Bekannt“ oder „übernommen“ bedeutet keine amtliche Prüfung. Der Rechner überträgt keine Werte an eine Behörde.</p></section>';
  }
+ // Säulen je Lebensmonat: Rest nach Kosten, sonst Einnahmen. Nur Darstellung vorhandener Werte.
+ function monthChartMarkup(rows,known){
+  const values=rows.map(x=>Number(known?x.cashAfter:x.income)||0);
+  if(values.length<2)return '';
+  const top=Math.max(1,...values.map(Math.abs));
+  const what=known?'Rest nach Haushalts- und Kita-Kosten':'Einnahmen vor Haushalts- und Kita-Kosten';
+  const low=values.indexOf(Math.min(...values)),high=values.indexOf(Math.max(...values));
+  return '<section class="v46-chart" aria-label="Geld je Lebensmonat"><h4>Geld je Lebensmonat</h4>'+
+   '<p class="v38-caption">'+what+' (Modellwerte). Am wenigsten in LM '+(low+1)+': '+eur(values[low])+'. Am meisten in LM '+(high+1)+': '+eur(values[high])+'.</p>'+
+   '<ol class="v46-bars" tabindex="0" aria-label="'+what+' je Lebensmonat">'+values.map((v,i)=>
+    '<li'+(v<0?' class="negative"':'')+' title="LM '+(i+1)+': '+eur(v)+'"><span class="v46-track" aria-hidden="true"><span style="height:'+Math.round(Math.abs(v)/top*100)+'%"></span></span><span aria-hidden="true">'+(i+1)+'</span><span class="v46-sr">LM '+(i+1)+': '+eur(v)+'</span></li>').join('')+'</ol>'+
+   (values.some(v=>v<0)?'<p class="v38-caption">Dunkelrot: In diesen Monaten reichen die Modelleinnahmen nicht für die Kosten.</p>':'')+'</section>';
+ }
  function summary(){
   if(mode==='idle')return '<h3>Beispiel auswählen</h3><p>'+(PUBLIC_TEST_PREVIEW?'Startet ohne Eingaben. Verändert Einkommen und Betreuungsdauer nur mit frei erfundenen Zahlen.':'Startet ohne Eingaben. Danach könnt ihr Einkommen und Betreuungsdauer persönlich anpassen.')+'</p>';
   if(!Array.isArray(current?.rows)||current.rows.length===0)return '<div class="v38-notice">Der Monatsplan konnte nicht berechnet werden.</div>';
@@ -7299,6 +7366,7 @@ const QuickStartV38=(()=>{
     '<p class="v41-totals"><strong>Modellierte Einnahmen vor Haushalts- und Kita-Kosten über '+until+' LM: '+eur(grossTotal)+'</strong>'+
     (known?'<span>Rest nach Haushalts- und Kita-Kosten über '+until+' LM: '+eur(cashTotal)+'. Weitere Kosten und Steuern können fehlen.</span>':
      '<span>Persönliche Haushaltsausgaben sind unbekannt; daher keine Aussage über verfügbares Restbudget, Engpässe oder Rücklagen.</span>')+'</p>'+
+    monthChartMarkup(rows,known)+
     dataQualityMarkup()+
     nextStepsMarkup()+bridgeMarkup()+
     '<details class="v41-review"><summary>Alle Einschränkungen und Hinweise ('+notices.length+')</summary>'+
@@ -8529,6 +8597,21 @@ const PaperworkV45=(()=>{
 })();
 
 /* V45_RUNTIME_END */
+/* V46_RUNTIME_START */
+const CologneV46=(()=>{
+ 'use strict';
+ function mount(){
+  const box=document.getElementById('v46Cologne');if(!box)return;
+  const holiday=document.getElementById('v46Holiday'),now=new Date();
+  holiday.hidden=!(now>=new Date(2026,11,24)&&now<new Date(2027,0,4));
+  document.getElementById('v46Jump')?.addEventListener('click',()=>{
+   box.open=true;box.scrollIntoView({block:'start'});box.querySelector('summary').focus({preventScroll:true});
+  });
+ }
+ return Object.freeze({mount});
+})();
+
+/* V46_RUNTIME_END */
 restore();initNav();listenInputs();listenAdvanced();listenTimeAxes();listenFinanceGuidance();listenV315Extras();listenV316Joint();listenIncomeGuide();listenUnderstandingGuide();
 $('standardCaseConfirmed').value=s.standardCaseConfirmed===true?'yes':s.standardCaseConfirmed===false?'no':'';
 $('standardCaseConfirmed').addEventListener('change',e=>{s.standardCaseConfirmed=e.target.value==='yes'?true:e.target.value==='no'?false:null;renderAll();persist()});
@@ -8538,6 +8621,7 @@ FamilyTimeCompareV42.mount();
 WhatIfV43.mount();
 PlanActionsV44.mount();
 PaperworkV45.mount();
+CologneV46.mount();
 renderAll();
 window.__elternzeitTest={getState:()=>clone(s),sanitizeImport,deleteLocalData,evaluate:()=>evaluate(s.schedule),modelPlan:id=>evaluate(makeSchedule(id)),chooseModel,showSlide,changeValue:(key,value)=>{s[key]=value;renderAll();persist()},applyBuilder,applyExample,builderSchedule,basis,plus,age,ageSpan,dateFor,ptNet,SCENARIOS,STAT,s};
 })();
